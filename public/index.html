@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Menu → QR Code</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>Turn your paper menu into a QR code</h1>
+      <p>Upload a PDF, or photograph each page of your menu, and get an instant QR code your customers can scan.</p>
+    </header>
+
+    <form id="upload-form" class="card">
+      <label class="field">
+        <span>Restaurant name</span>
+        <input type="text" id="restaurantName" name="restaurantName" placeholder="e.g. Tejapeela's Kitchen" maxlength="120" />
+      </label>
+
+      <label class="field">
+        <span>Menu file(s)</span>
+        <input type="file" id="menuFiles" name="menuFiles" accept=".pdf,.jpg,.jpeg,.png" multiple required />
+        <small>Upload one PDF, or multiple photos (one per page) — JPG or PNG.</small>
+      </label>
+
+      <div id="file-preview" class="file-preview"></div>
+
+      <button type="submit" id="submit-btn" class="btn primary">Generate QR Code</button>
+      <p id="error-message" class="error" hidden></p>
+    </form>
+
+    <section id="result" class="card result" hidden>
+      <h2>Your menu is ready</h2>
+      <img id="qr-image" alt="QR code linking to your menu" class="qr-image" />
+      <p class="menu-link">
+        <a id="menu-link" target="_blank" rel="noopener"></a>
+      </p>
+      <div class="result-actions">
+        <a id="download-qr" class="btn" download="menu-qr-code.png">Download QR Code</a>
+        <button type="button" id="copy-link" class="btn">Copy Link</button>
+        <button type="button" id="start-over" class="btn">Create Another</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f6f4ef;
+  --card: #ffffff;
+  --text: #1f1b16;
+  --muted: #6b6259;
+  --accent: #c9622c;
+  --accent-dark: #a94f21;
+  --border: #e5ddd0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17140f;
+    --card: #211c15;
+    --text: #f2ece1;
+    --muted: #a89d8c;
+    --border: #382f24;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.hero { text-align: center; margin-bottom: 32px; }
+.hero h1 { font-size: 2rem; margin-bottom: 8px; }
+.hero p { color: var(--muted); margin: 0; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.field { display: block; margin-bottom: 20px; }
+.field span { display: block; font-weight: 600; margin-bottom: 6px; }
+.field input[type="text"],
+.field input[type="file"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 1rem;
+}
+.field small { display: block; color: var(--muted); margin-top: 6px; }
+
+.file-preview { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.file-preview .thumb {
+  font-size: 0.8rem;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  width: 100%;
+  font-weight: 600;
+}
+.btn.primary:hover { background: var(--accent-dark); }
+.btn.primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.error {
+  color: #c0392b;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.result { text-align: center; }
+.qr-image {
+  width: 240px;
+  height: 240px;
+  margin: 16px auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: white;
+}
+
+.menu-link a { color: var(--accent); word-break: break-all; }
+
+.result-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}

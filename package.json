@@ -1,0 +1,18 @@
+{
+  "name": "restaurant-menu-qr-code",
+  "version": "1.0.0",
+  "description": "Upload a paper or PDF restaurant menu and get a shareable QR code that links to it.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0",
+    "nanoid": "^3.3.7",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.3"
+  }
+}
